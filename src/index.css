@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family: "Poppins", sans-serif;
+  background:#F8FAFC;
+  color:#1F2937;
+}
+
+html{
+  scroll-behavior:smooth;
+}
