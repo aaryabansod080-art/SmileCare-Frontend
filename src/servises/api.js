@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "http://localhost:https://smilecare-backend-9rrt.onrender.com//api",
+  baseURL: "https://smilecare-backend-9rrt.onrender.com/api",
 });
 
 
